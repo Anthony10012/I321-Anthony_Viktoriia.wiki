@@ -30,4 +30,8 @@ Welcome to the I321-Anthony_Viktoriia wiki!
 ![29c0297a-2fb6-449e-a6f4-22433b917b0e](https://github.com/user-attachments/assets/85bc3364-feae-459f-aed3-aca5dcb870fb)
 
 
+**Affichage Finale de la carte de pizza**
+
+
+<img width="548" height="883" alt="image" src="https://github.com/user-attachments/assets/3e2f05b4-9636-45be-9f7b-77b702a21309" />
 
