@@ -20,7 +20,7 @@ Welcome to the I321-Anthony_Viktoriia wiki!
 
 
 
-**Affichage des ingrédients**
+**Affichage des ingrédients de la Pizza du jour/Moment**
 
 ![f0db075a-21d1-440c-a7b9-72fcba9a2d81](https://github.com/user-attachments/assets/1fe63373-3c42-4cc4-b25c-9a7e85ce5605)
 
