@@ -1,2 +1,26 @@
 Welcome to the I321-Anthony_Viktoriia wiki!
 
+**Affichage du Titre pour la Pizza du jour/Moment**
+
+
+![285706c2-6b6c-4369-b3df-da0f9faa1631](https://github.com/user-attachments/assets/96ac4a02-be34-49bc-a7d7-d5ab7317deda)
+
+
+
+**Affichage de la Pizza du jour/Moment**
+
+![afe6ec59-f7b6-4250-9c0b-44e0bb8a451c](https://github.com/user-attachments/assets/76c53644-48d0-4215-93fd-2d91b1843070)
+
+
+
+**Affichage du nom avec son prix**
+
+
+![22c324fa-af7a-45fa-86d0-098491d6e171](https://github.com/user-attachments/assets/2abc9d83-8d50-46e1-8a33-13b4d8cac810)
+
+
+
+**Affichage des ingrédients**
+
+![f0db075a-21d1-440c-a7b9-72fcba9a2d81](https://github.com/user-attachments/assets/1fe63373-3c42-4cc4-b25c-9a7e85ce5605)
+
