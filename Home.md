@@ -13,7 +13,7 @@ Welcome to the I321-Anthony_Viktoriia wiki!
 
 
 
-**Affichage du nom avec son prix**
+**Affichage de la Pizza du jour/Moment avec son nom et son prix**
 
 
 ![22c324fa-af7a-45fa-86d0-098491d6e171](https://github.com/user-attachments/assets/2abc9d83-8d50-46e1-8a33-13b4d8cac810)
