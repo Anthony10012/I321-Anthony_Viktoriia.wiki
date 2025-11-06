@@ -24,3 +24,10 @@ Welcome to the I321-Anthony_Viktoriia wiki!
 
 ![f0db075a-21d1-440c-a7b9-72fcba9a2d81](https://github.com/user-attachments/assets/1fe63373-3c42-4cc4-b25c-9a7e85ce5605)
 
+
+**Affichage de la liste des pizzas**
+
+![29c0297a-2fb6-449e-a6f4-22433b917b0e](https://github.com/user-attachments/assets/85bc3364-feae-459f-aed3-aca5dcb870fb)
+
+
+
