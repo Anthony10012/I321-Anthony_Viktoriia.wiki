@@ -35,3 +35,11 @@ Welcome to the I321-Anthony_Viktoriia wiki!
 
 <img width="548" height="883" alt="image" src="https://github.com/user-attachments/assets/3e2f05b4-9636-45be-9f7b-77b702a21309" />
 
+
+
+MCD, MLD db:
+
+<img width="1244" height="804" alt="mcd" src="https://github.com/user-attachments/assets/af3f144a-efed-4c88-9c13-c38f34f12f40" />
+
+<img width="1254" height="710" alt="mld" src="https://github.com/user-attachments/assets/9d7bec7b-0813-4dbb-8daa-d0786bd16759" />
+
